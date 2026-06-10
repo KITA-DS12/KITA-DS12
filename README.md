@@ -1,6 +1,9 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24283b,50:7aa2f7,100:bb9af7&height=200&section=header&text=KITA-DS12&fontColor=c0caf5&animation=fadeIn&fontSize=70&desc=Full%20Cycle%20Developer&descSize=20&descAlignY=72" width="100%" alt="header" />
 
 <div align="center">
+  <a href="https://xn--djr.net/">
+    <img src="https://img.shields.io/badge/Portfolio-%E5%8C%97.net-7aa2f7?style=for-the-badge&labelColor=24283b" alt="Portfolio - 北.net" />
+  </a>
   <img src="https://komarev.com/ghpvc/?username=KITA-DS12&style=for-the-badge&color=7aa2f7&labelColor=24283b" alt="profile views" />
 </div>
 
